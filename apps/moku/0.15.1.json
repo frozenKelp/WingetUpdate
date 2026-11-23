@@ -1,0 +1,15 @@
+{
+  "version": "0.15.1",
+  "tagName": "v0.15.1",
+  "publishedAt": "2026-11-17",
+  "installerUrl": "https://github.com/moku-project/Moku/releases/download/v0.15.1/Moku_0.15.1_x64-setup.exe",
+  "installerSha256": "3B7E00F82A4AC0A049E748E82E473201E537B60A9E8001E167EBC660A3EB2F8D",
+  "installers": [
+    {
+      "url": "https://github.com/moku-project/Moku/releases/download/v0.15.1/Moku_0.15.1_x64-setup.exe",
+      "sha256": "3B7E00F82A4AC0A049E748E82E473201E537B60A9E8001E167EBC660A3EB2F8D"
+    }
+  ],
+  "releaseNotesUrl": "https://github.com/moku-project/Moku/releases/tag/v0.15.1",
+  "releaseNotes": "# Moku v0.15.1\n**Released:** November 16, 2026\n> \"History that keeps up.\"\n\n## Highlights\n- **Reading history works again**: new sessions show up right away, and stats no longer reset to zero after reopening Moku\n- **Chapters from some sources load again**: pages that failed with HTTP 400 now open and download (Tsunagu#8)\n\n## Improvements\n- History and stats refresh when you open Home or History, or come back to the window, so sessions read on paired devices show up without restarting\n- History from before 0.15.0 is now brought over in full, including titles read outside the library\n- Installing an app APK instead of an extension now says so plainly instead of showing an internal error\n- Arch install instructions now explain building the packages with `makepkg`, since neither is on the AUR\n- Bundled Tsunagu updated to 0.8.1\n\n## Bug Fixes\n- Fixed reading stats resetting to zero on Windows and iOS\n- Fixed history stopping recording after a single failed request to the server\n- Fixed reading sessions not yet saved being lost when reconnecting to the server\n- Fixed a failed stats request leaving the history list empty\n- Fixed the History tab's \"All\" filter hiding sessions\n\n## Notes\n- Update Moku for Android to get the same fixes on your phone\n- Arch: build Tsunagu 0.8.1 before Moku, as the package now requires it"
+}
